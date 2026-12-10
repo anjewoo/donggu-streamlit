@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "source_name": "광주 빅데이터 통합플랫폼",
+    "source_url": "https://bigdata.jeonnam-gwangju.go.kr/usr/main/goMain.rd",
+    "source_navigation": [
+      "데이터시각화",
+      "인구",
+      "유동인구분석",
+      "시간대별 유동인구 현황",
+      "Show Data"
+    ],
+    "data_provider": "SKT",
+    "source_update_date": "2026-12-09",
+    "retrieved_date": "2026-12-10",
+    "district_name": "동구",
+    "region_scope": "옛 광주광역시 5개 자치구 중 동구",
+    "month": "2026-09",
+    "timezone": "Asia/Seoul",
+    "sex": "all",
+    "unit": "명",
+    "metric_definition": "월별 특정 시간대·지역의 중복을 포함한 인구 유동량",
+    "source_license_notice": "공공누리 제4유형: 출처표시, 상업적 이용금지, 변경금지"
+  },
+  "records": [
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "00:00",
+      "floating_population": 14644
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "01:00",
+      "floating_population": 10464
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "02:00",
+      "floating_population": 7878
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "03:00",
+      "floating_population": 6711
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "04:00",
+      "floating_population": 6723
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "05:00",
+      "floating_population": 9202
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "06:00",
+      "floating_population": 16564
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "07:00",
+      "floating_population": 33674
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "08:00",
+      "floating_population": 58166
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "09:00",
+      "floating_population": 57513
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "10:00",
+      "floating_population": 61804
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "11:00",
+      "floating_population": 67648
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "12:00",
+      "floating_population": 72218
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "13:00",
+      "floating_population": 72636
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "14:00",
+      "floating_population": 72284
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "15:00",
+      "floating_population": 73419
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "16:00",
+      "floating_population": 74063
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "17:00",
+      "floating_population": 73248
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "18:00",
+      "floating_population": 67336
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "19:00",
+      "floating_population": 54286
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "20:00",
+      "floating_population": 47644
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "21:00",
+      "floating_population": 40845
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "22:00",
+      "floating_population": 31232
+    },
+    {
+      "month": "2026-09",
+      "district": "동구",
+      "time_slot": "23:00",
+      "floating_population": 20636
+    }
+  ]
+}
