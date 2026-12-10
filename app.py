@@ -7,7 +7,7 @@ import streamlit as st
 
 from model import load_data, optimize, prepare
 
-st.set_page_config(page_title="광주 동구 쓰레기통 입지 분석", page_icon="📍", layout="wide")
+st.set_page_config(page_title="광주 동구 쓰레기통 입지 최적화", page_icon="📍", layout="wide")
 st.markdown("""
 <style>
 .stApp {background:#f4f8f7;}
